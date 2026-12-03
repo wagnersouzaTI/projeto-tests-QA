@@ -1,0 +1,87 @@
+{
+  "gerado_em": "2026-11-25T19:54:28",
+  "base_url": "https://automationexercise.com",
+  "navegador": "chrome 158.0.8127.37",
+  "resultados": {
+    "CT01": {
+      "status": "aprovado",
+      "mensagem": "",
+      "observacoes": "",
+      "duracao_s": 12.17,
+      "evidencia": "CT01_cadastro.png",
+      "executado_em": "2026-11-25T19:52:13"
+    },
+    "CT02": {
+      "status": "aprovado",
+      "mensagem": "",
+      "observacoes": "",
+      "duracao_s": 3.63,
+      "evidencia": "CT02_email_existente.png",
+      "executado_em": "2026-11-25T19:52:32"
+    },
+    "CT03": {
+      "status": "aprovado",
+      "mensagem": "",
+      "observacoes": "",
+      "duracao_s": 3.6,
+      "evidencia": "CT03_login_invalido.png",
+      "executado_em": "2026-11-25T19:52:58"
+    },
+    "CT08": {
+      "status": "aprovado",
+      "mensagem": "",
+      "observacoes": "",
+      "duracao_s": 2.67,
+      "evidencia": "CT08_exclusao.png",
+      "executado_em": "2026-11-25T19:53:21"
+    },
+    "CT04": {
+      "status": "aprovado",
+      "mensagem": "",
+      "observacoes": "",
+      "duracao_s": 9.29,
+      "evidencia": "CT04_busca.png",
+      "executado_em": "2026-11-25T19:53:33"
+    },
+    "CT05": {
+      "status": "reprovado",
+      "mensagem": "qtd 0: carrinho ficou com item de quantidade inválida [0]",
+      "observacoes": "qtd 0: aceita; carrinho=[(0, 0)] | qtd 1: aceita; carrinho=[(1, 500)] | qtd 999: aceita; carrinho=[(999, 499500)]",
+      "duracao_s": 8.58,
+      "evidencia": "CT05_quantidades.png",
+      "executado_em": "2026-11-25T19:53:45"
+    },
+    "CT06": {
+      "status": "aprovado",
+      "mensagem": "",
+      "observacoes": "",
+      "duracao_s": 4.48,
+      "evidencia": "CT06_carrinho.png",
+      "executado_em": "2026-11-25T19:53:53"
+    },
+    "CT09": {
+      "status": "aprovado",
+      "mensagem": "",
+      "observacoes": "",
+      "duracao_s": 4.97,
+      "evidencia": "CT09_checkout.png",
+      "executado_em": "2026-11-25T19:54:08"
+    },
+    "CT07": {
+      "status": "aprovado",
+      "mensagem": "",
+      "observacoes": "",
+      "duracao_s": 6.13,
+      "evidencia": "CT07_contato_sem_email.png",
+      "executado_em": "2026-11-25T19:54:18"
+    },
+    "CT10": {
+      "status": "aprovado",
+      "mensagem": "",
+      "observacoes": "",
+      "duracao_s": 4.04,
+      "evidencia": "CT10_contato.png",
+      "executado_em": "2026-11-25T19:54:26"
+    }
+  }
+}

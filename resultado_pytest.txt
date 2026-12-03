@@ -1,0 +1,27 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\sjedu\AppData\Local\Programs\Python\Python314\python.exe
+rootdir: C:\Users\sjedu\Downloads\projeto_A3_grupo5\projeto_A3_grupo5
+configfile: pytest.ini
+testpaths: tests
+collecting ... collected 10 items
+
+tests/test_fluxo1_conta.py::test_ct01_cadastro_valido PASSED             [ 10%]
+tests/test_fluxo1_conta.py::test_ct02_email_ja_cadastrado PASSED         [ 20%]
+tests/test_fluxo1_conta.py::test_ct03_login_senha_errada PASSED          [ 30%]
+tests/test_fluxo1_conta.py::test_ct08_excluir_conta PASSED               [ 40%]
+tests/test_fluxo2_busca.py::test_ct04_busca_de_produto PASSED            [ 50%]
+tests/test_fluxo3_carrinho.py::test_ct05_quantidade_0_1_999 FAILED       [ 60%]
+tests/test_fluxo3_carrinho.py::test_ct06_dois_produtos_no_carrinho PASSED [ 70%]
+tests/test_fluxo4_checkout.py::test_ct09_checkout_revisao_do_pedido PASSED [ 80%]
+tests/test_fluxo5_contato.py::test_ct07_contato_sem_email PASSED         [ 90%]
+tests/test_fluxo5_contato.py::test_ct10_contato_dados_validos PASSED     [100%]
+
+================================== FAILURES ===================================
+________________________ test_ct05_quantidade_0_1_999 _________________________
+tests\test_fluxo3_carrinho.py:37: in test_ct05_quantidade_0_1_999
+    assert not erros, "; ".join(erros)
+E   AssertionError: qtd 0: carrinho ficou com item de quantidade inv�lida [0]
+E   assert not ['qtd 0: carrinho ficou com item de quantidade inv�lida [0]']
+=========================== short test summary info ===========================
+FAILED tests/test_fluxo3_carrinho.py::test_ct05_quantidade_0_1_999 - Assertio...
+=================== 1 failed, 9 passed in 147.50s (0:02:27) ===================
